@@ -1,12 +1,13 @@
-# Private Coin Ads<br />
+# Private Coin Ads
+
+Questo progetto nasce per offrire alla comunità di **Crypto Hide Coin** una vetrina utile alla pubblicazione dei propri annunci di scambio **coin**.<br />
 <br />
-Questo progetto nasce per offrire alla comunità di **Crypto Hide Coin** una vetrina per la pubblicazione degli annunci di scambio dei coin.<br />
+Attraverso questo strumento sarà possibile calcolare gli indici di riferimento utili nel corso della formulazione dei propri annunci.<br />
 <br />
-Questo strumento consente la determinazione dei seguenti indici:
-* indice di offerta (listino di vendita)
-* indice delle proposte (proposte di acquisto)
-* indice delle contrattazioni (prezzo finale di vendita)
-<br />
-In questo modo sarà possibile avere anche dei riferimenti in termini di formulazione dei propri annunci.<br />
+Essa consente la determinazione dei seguenti indici:<br />
+* indice di offerta (listino di vendita)<br />
+* indice delle proposte (proposte di acquisto)<br />
+* indice delle contrattazioni (prezzo finale di vendita)<br />
+* indice degli scambi recenti<br />
 <br />
 Il sito web consentirà solo la gestione degli annunci e lo scambio materiale è demandato alle azioni degli utenti.<br />
