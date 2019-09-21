@@ -5,7 +5,6 @@ Un sistema meno articolato degli exchange per le comunità locali.<br />
 Tra le comunità che maggiormente beneficeranno di questo sistema vi è quella di **Crypto Hide Coin** che al momento non si appoggia a nessun **exchange**.<br/>
 Una vetrina utile alla pubblicazione dei propri annunci di scambio diretto dei propri **coin**.<br />
 <br />
-Il [funzionamento del sistema](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Funzionamento-in-breve) in breve.
 Attraverso questo strumento sarà possibile calcolare gli indici di riferimento utili nel corso della formulazione dei propri annunci.<br />
 <br />
 Essa consente la determinazione dei seguenti indici:<br />
@@ -14,4 +13,5 @@ Essa consente la determinazione dei seguenti indici:<br />
 * indice delle **contrattazioni** giornaliere (prezzo finale di vendita)<br />
 * indice degli **scambi recenti**<br />
 <br />
+Il [funzionamento del sistema](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Funzionamento-in-breve) in breve.
 Il sito web consentirà solo la gestione degli annunci e lo scambio materiale è demandato alle azioni degli utenti.
