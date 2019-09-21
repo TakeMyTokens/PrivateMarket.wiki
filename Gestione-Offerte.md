@@ -10,7 +10,7 @@ Tale pannello visualizzerà le seguenti informazioni:
 * Coda attuale<br/><br/>
 
 E poi i comandi relativi ad ogni riga:<br/>
-* Sono interessato, mi metto in coda<br/>
-<br/>
+* Sono interessato, mi metto in coda<br/><br/>
+
 Tra gli altri comandi che saranno disponibili in questa pagina saranno:<br/>
 * Accedi all'area personale
