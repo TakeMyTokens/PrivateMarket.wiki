@@ -1,3 +1,10 @@
 # Il funzionamento del sistema in breve <br/>
 Il sito web / l'applicazione web contengono un quadro generale delle offerte e delle proposte presenti in archivio.<br />
-Il 
+Per pubblicare o interagire con le proposte è necessario disporre di un account **Crypto Hide Coin**.<br/>
+Una volta autenticato, l'utente potrà mandare un messaggio o manifestare interesse per le proposte presentate dal sito.<br/>
+<br />
+Elenco delle funzioni disponibili sulla piattaforma:
+* Gestione offerte / proposte pubbliche
+* Accesso all'area personale
+     * Gestione della propria Casella messaggi
+     * Gestione delle proprie Offerte / Proposte
