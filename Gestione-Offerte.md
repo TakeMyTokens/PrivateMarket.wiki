@@ -9,8 +9,8 @@ Tale pannello visualizzerà le seguenti informazioni:
 * Data scadenza offerta
 * Coda attuale
 <br/>
-E poi i comandi relativi ad ogni riga:
-* Sono interessato, mi metto in coda
+E poi i comandi relativi ad ogni riga:<br/>
+* Sono interessato, mi metto in coda<br/>
 <br/>
-Tra gli altri comandi che saranno disponibili in questa pagina saranno:
+Tra gli altri comandi che saranno disponibili in questa pagina saranno:<br/>
 * Accedi all'area personale
