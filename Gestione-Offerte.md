@@ -1,4 +1,4 @@
-La **gestione delle offerte** è costituita da un pannello contenente tutte le offerte attive.
+La **gestione delle offerte** è costituita da un pannello contenente tutte le offerte attive.<br/>
 
 Tale pannello visualizzerà le seguenti informazioni:
 * WalletID
@@ -8,9 +8,9 @@ Tale pannello visualizzerà le seguenti informazioni:
 * Valore scambio
 * Data scadenza offerta
 * Coda attuale
-
+<br/>
 E poi i comandi relativi ad ogni riga:
 * Sono interessato, mi metto in coda
-
+<br/>
 Tra gli altri comandi che saranno disponibili in questa pagina saranno:
 * Accedi all'area personale
