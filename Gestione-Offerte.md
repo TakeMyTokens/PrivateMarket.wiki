@@ -7,9 +7,9 @@ Tale pannello visualizzerà le seguenti informazioni:
 * Coin di scambio
 * Valore scambio
 * Data scadenza offerta
-* Coda attuale
-<br/>
-E poi i comandi relativi ad ogni riga:
+* Coda attuale<br/>
+
+E poi i comandi relativi ad ogni riga:<br/>
 * Sono interessato, mi metto in coda<br/>
 <br/>
 Tra gli altri comandi che saranno disponibili in questa pagina saranno:<br/>
