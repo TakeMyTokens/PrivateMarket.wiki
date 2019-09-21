@@ -1,6 +1,9 @@
 # Private Coin Ads
 
-Questo progetto nasce per offrire alla comunità di **Crypto Hide Coin** una vetrina utile alla pubblicazione dei propri annunci di scambio **coin**.<br />
+Questo progetto nasce per offrire a qualsiasi comunità di critovalute la possibilità di scambiarsi coin di tipo diverso.<br />
+Un sistema meno articolato degli exchange per le comunità locali.<br />
+Tra le comunità che maggiormente beneficeranno di questo sistema vi è quella di **Crypto Hide Coin** che al momento non si appoggia a nessun **exchange**.<br/>
+Una vetrina utile alla pubblicazione dei propri annunci di scambio **coin**.<br />
 <br />
 Attraverso questo strumento sarà possibile calcolare gli indici di riferimento utili nel corso della formulazione dei propri annunci.<br />
 <br />
