@@ -14,5 +14,5 @@ Essa consente la determinazione dei seguenti indici:<br />
 * indice degli **scambi recenti**<br />
 <br />
 Il sito web consentirà solo la gestione degli annunci e lo scambio materiale è demandato alle azioni degli utenti.<br />
-<br/>
+
 Il [funzionamento del sistema](https://www.ciao.it) in breve.<br/>
