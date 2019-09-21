@@ -3,7 +3,7 @@ Per pubblicare o interagire con le proposte è necessario disporre di un account
 Una volta autenticato, l'utente potrà mandare un messaggio o manifestare interesse per le proposte presentate dal sito.<br/>
 <br />
 Elenco delle funzioni disponibili sulla piattaforma:
-* Gestione offerte / proposte pubbliche
+* [Gestione offerte / proposte pubbliche](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Gestione-Offerte)
 * Accesso all'area personale
      * Gestione della propria Casella messaggi
      * Gestione delle proprie Offerte / Proposte
