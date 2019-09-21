@@ -8,7 +8,7 @@ Tale pannello visualizzerà le seguenti informazioni:
 * Valore scambio
 * Data scadenza offerta
 * Coda attuale
-<br>
+<br/>
 E poi i comandi relativi ad ogni riga:
 * Sono interessato, mi metto in coda<br/>
 <br/>
