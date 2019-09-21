@@ -1,1 +1,16 @@
-La gestione delle offerte è costituita da un pannello specifico per l'illustrazione dell'elenco completo delle offerte attive.
+La **gestione delle offerte** è costituita da un pannello contenente tutte le offerte attive.
+
+Tale pannello visualizzerà le seguenti informazioni:
+* WalletID
+* Coin
+* Quantità
+* Coin di scambio
+* Valore scambio
+* Data scadenza offerta
+* Coda attuale
+
+E poi i comandi relativi ad ogni riga:
+* Sono interessato, mi metto in coda
+
+Tra gli altri comandi che saranno disponibili in questa pagina saranno:
+* Accedi all'area personale
