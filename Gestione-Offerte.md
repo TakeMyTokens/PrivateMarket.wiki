@@ -1,4 +1,4 @@
-La **gestione delle offerte** è costituita da un pannello contenente tutte le offerte attive.<br/>
+La **gestione delle offerte** è costituita da un pannello contenente tutte le offerte attive.<br/><br/>
 
 Tale pannello visualizzerà le seguenti informazioni:
 * WalletID
