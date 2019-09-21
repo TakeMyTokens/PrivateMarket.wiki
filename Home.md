@@ -11,7 +11,7 @@ Essa consente la determinazione dei seguenti indici:<br />
 * indice delle **offerte** (listino di vendita)<br />
 * indice delle **proposte** (proposte di acquisto)<br />
 * indice delle **contrattazioni** giornaliere (prezzo finale di vendita)<br />
-* indice degli **scambi recenti**<br />
+* indice degli **scambi recenti**<br /><br />
 Il [funzionamento del sistema](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Funzionamento-in-breve) in breve.
-<br />
+<br /><br />
 Il sito web consentirà solo la gestione degli annunci e lo scambio materiale è demandato alle azioni degli utenti.
