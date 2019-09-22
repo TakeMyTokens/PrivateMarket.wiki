@@ -1,16 +1,16 @@
-L'utente, agendo dalla propria area personale potrà variare offerte caricate in precedenza.
+L'utente, agendo dalla propria area personale, potrà variare annunci già caricati in passato.
 
-Le informazioni che potranno essere variate sono:
+Le informazioni soggette a variazione potranno essere:
 
 * **Quantità di coin desiderata** (obbligatorio)
 
 * Data limite massima dell'offerta (facoltativo)
 * Zona territoriali in cui si desidera effettuare lo scambio (facoltativo)
 
-* Il prezzo è trattabile oppure prezzo fisso (facoltativo)
-* Si accettano proposte di scambio con prodotti equivalenti (facoltativo)
-* Collegamento all'offerta principale (facoltativo)<br/>
+* Se si tratta di prezzo trattabile oppure prezzo fisso (facoltativo)
+* Si accettano proposte di scambio con prodotti di equivalente valore (facoltativo)
+* Collegamento ad un annuncio principale (facoltativo)<br/>
 
-Qualora l'utente desiderasse modificare altro dovrà cancellare l'offerta e re-inserirla.
+Qualora l'utente desiderasse modificare altre informazioni dovrà cancellare l'annuncio e re-inserirlo.
 
-Nota: si faccia attenzione al fatto che la variazione determinerà comunque una nuova versione dell'offerta non la sovrascrittura
+Nota: si faccia attenzione al fatto che la variazione determinerà comunque una nuova versione dell'annuncio e non la sovrascrittura
