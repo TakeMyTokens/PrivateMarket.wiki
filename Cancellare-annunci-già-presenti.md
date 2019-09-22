@@ -1,5 +1,5 @@
 Ogni annuncio potrà essere rimosso in autonomia dalla visualizzazione della bacheca.
 
-Durante il processo di cancellazione degli annunci sarà richiesto all'utente se desidera cancellare un'annuncio perché ha effettuato  
+Durante il processo di cancellazione dell'annuncio sarà richiesto se desidera cancellarlo perché ha effettuato la vendita oppure no. Inoltre, sarà richiesto se desidera lasciare visibile l'annuncio o se desidera nasconderlo dalla bacheca.
 
 Nota: si faccia attenzione al fatto che la cancellazione determinerà comunque un offuscamento e non una cancellazione reale.
