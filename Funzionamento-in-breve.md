@@ -4,6 +4,6 @@ Una volta autenticato, l'utente potrà mandare un messaggio o manifestare intere
 <br />
 Elenco delle funzioni disponibili sulla piattaforma:
 * [Gestione offerte / proposte pubbliche](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Gestione-Offerte)
-* Accesso all'area personale
+* [Accesso all'area personale](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Accesso-all'area-personale)
      * Gestione della propria Casella messaggi
      * Gestione delle proprie Offerte / Proposte
