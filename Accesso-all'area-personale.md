@@ -1,2 +1,3 @@
-A differenza di altri siti/servizi, non è presente un doppio comando "Accedi / Registrati".
-Take My Tokens è un servizio basato 
+A differenza di altri siti/servizi, in **Take My Tokens** non è presente un doppio comando "Accedi / Registrati".<br/>
+**Take My Tokens** è un servizio basato su Wallet ID già presenti nel sistema e quindi sarà presente solo il bottone "**Accedi**".
+Accedi, effettua una richiesta firmata e quindi, anche al primo accesso, riconosce subito l'utenza.
