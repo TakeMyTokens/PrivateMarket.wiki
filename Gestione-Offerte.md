@@ -1,13 +1,16 @@
 La **gestione delle offerte** è costituita da un pannello contenente tutte le offerte attive.<br/><br/>
 
 Tale pannello visualizzerà le seguenti informazioni:
-* WalletID
-* Coin
-* Quantità
-* Coin di scambio
-* Valore scambio
-* Data scadenza offerta
-* Coda attuale<br/><br/>
+* **Wallet ID**
+* **Coin**
+* **Quantità**
+* **Coin atteso**
+* **Valore desiderato**
+* **Data scadenza offerta**
+* **Zona di scambio**
+* **Prezzo Trattabile**
+* **Accetto scambi con oggetti**
+* **Coda attuale**<br/><br/>
 
 E poi i comandi relativi ad ogni riga:<br/>
 * Sono interessato, mi metto in coda<br/><br/>
