@@ -12,7 +12,7 @@ Tale pannello visualizzerà le seguenti informazioni:
 * **Accetto scambi con oggetti**
 * **Coda attuale**<br/><br/>
 
-Il pannello conterrà strumenti di filtro<br/><br/>
+Il pannello conterrà **strumenti di filtro**<br/><br/>
 
 E poi i comandi relativi ad ogni riga:<br/>
 * **Sono interessato, coda**<br/><br/>
