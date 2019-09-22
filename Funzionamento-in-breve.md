@@ -3,7 +3,7 @@ Per pubblicare o interagire con gli annunci è necessario disporre di un account
 Una volta autenticato, l'utente potrà mandare un messaggio, pubblicare annunci o manifestare l'interesse per gli annunci già presenti sul sito.<br/>
 <br />
 Elenco delle funzioni disponibili sulla piattaforma:
-* [Gestione annunci](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Gestione-Offerte)
+* [Gestione annunci](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Bacheca-Annunci)
 * [Accesso all'area personale](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Accesso-all'area-personale)
      * Gestione della propria Casella messaggi
      * [Gestione dei propri annunci](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Gestione-delle-proprie-offerte)
