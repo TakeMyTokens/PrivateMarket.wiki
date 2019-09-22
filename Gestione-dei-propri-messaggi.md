@@ -1,0 +1,1 @@
+Attraverso la propria area personale sarà possibile ricevere, rispondere e creare nuovi messaggi da inviare ad altri utenti
