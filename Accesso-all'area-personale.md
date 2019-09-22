@@ -4,5 +4,5 @@ Accedi, accetta una richiesta firmata e quindi, anche al primo accesso, riconosc
 
 L'**area personale** dell'utente consentirà:
 
-1. la **gestione delle proprie offerte**
+1. la **[gestione delle proprie offerte](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Gestione-delle-proprie-offerte)**
 2. la **gestione dei propri messaggi**
