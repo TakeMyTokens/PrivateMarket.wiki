@@ -18,4 +18,4 @@ E poi i comandi relativi ad ogni riga:<br/>
 * **Sono interessato, coda**<br/><br/>
 
 Tra gli altri comandi che saranno disponibili in questa pagina saranno:<br/>
-* **Accedi all'area personale**
+* **[Accesso all'area personale](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Accesso-all'area-personale)**
