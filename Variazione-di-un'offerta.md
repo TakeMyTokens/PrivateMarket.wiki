@@ -9,6 +9,8 @@ Le informazioni che potranno essere variate sono:
 
 * Il prezzo è trattabile oppure prezzo fisso (facoltativo)
 * Si accettano proposte di scambio con prodotti equivalenti (facoltativo)
-* Collegamento all'offerta principale (facoltativo)
+* Collegamento all'offerta principale (facoltativo)<br/>
+
+Qualora l'utente desiderasse modificare altro dovrà cancellare l'offerta e re-inserirla.
 
 Nota: si faccia attenzione al fatto che la variazione determinerà comunque una nuova versione dell'offerta non la sovrascrittura
