@@ -1,11 +1,11 @@
 # Private Coin Ads
 
 Questo progetto nasce per offrire a qualsiasi comunità di critovalute la possibilità di scambiarsi coin di tipo diverso.<br />
-Un sistema meno articolato degli exchange per le comunità locali.<br />
-Tra le comunità che maggiormente beneficeranno di questo sistema vi è quella di **Crypto Hide Coin** che al momento non si appoggia a nessun **exchange**.<br/>
-Una vetrina utile alla pubblicazione dei propri annunci di scambio diretto dei propri **coin**.<br />
+Stiamo parlando di un'annunceria ovvero di un sistema meno articolato degli exchange.<br />
+Tra le comunità che maggiormente beneficeranno di questo sistema vi è quella di **Crypto Hide Coin** che al momento non si appoggia a nessun **exchange**.<br/><br/>
+Una vetrina utile alla pubblicazione di annunci di scambio diretto dei propri **coin**.<br />
 <br />
-Attraverso questo strumento sarà possibile calcolare gli indici di riferimento utili nel corso della formulazione dei propri annunci.<br />
+Attraverso questo strumento sarà possibile calcolare anche gli indici di riferimento utili nel corso della formulazione dei propri annunci.<br />
 <br />
 Essa consente la determinazione dei seguenti indici:<br />
 * indice delle **offerte** (listino di vendita)<br />
