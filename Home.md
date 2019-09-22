@@ -15,4 +15,6 @@ Essa consente la determinazione dei seguenti indici:<br />
 
 Il sito web consentirà solo la gestione degli annunci e lo scambio materiale è demandato alle azioni degli utenti.
 
+Alla versione attuale, il sistema non prevederà costi di pubblicazione o fee post vendita.
+
 Il [funzionamento del sistema](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Funzionamento-in-breve) in breve.
