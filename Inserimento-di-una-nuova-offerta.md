@@ -1,4 +1,4 @@
-L'utente potrà aggiungere in autonomia offerte.
+L'utente potrà aggiungere in autonomia offerte.<br/><br/>
 
 Per far ciò è necessario compilare il seguente form:
 
