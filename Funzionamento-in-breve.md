@@ -5,5 +5,5 @@ Una volta autenticato, l'utente potrà mandare un messaggio, pubblicare annunci 
 Elenco delle funzioni disponibili sulla piattaforma:
 * [Gestione annunci](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Bacheca-Annunci)
 * [Accesso all'area personale](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Accesso-all'area-personale)
-     * Gestione della propria Casella messaggi
+     * [Gestione della propria Casella messaggi](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Gestione-dei-propri-messaggi)
      * [Gestione dei propri annunci](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Gestione-delle-proprie-offerte)
