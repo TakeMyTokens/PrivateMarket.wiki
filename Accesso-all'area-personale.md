@@ -5,4 +5,4 @@ Accedi, accetta una richiesta firmata e quindi, anche al primo accesso, riconosc
 L'**area personale** dell'utente consentirà:
 
 1. la **[gestione dei propri annunci](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Gestione-dei-propri-annunci)**
-2. la **gestione dei propri messaggi**
+2. la **[gestione dei propri messaggi](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Gestione-dei-propri-messaggi)**
