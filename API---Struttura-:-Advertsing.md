@@ -17,6 +17,5 @@
 | AcceptOtherItems | Boolean | False |
 | Negotiable | Boolean | False |
 | OnlyEntireAmount | Boolean | False |
-| ExchangeWithCoin | Boolean | False |
 | ExchangeArea | String | "" |
 | CurrentNumberQueue | Integer | 0 |
