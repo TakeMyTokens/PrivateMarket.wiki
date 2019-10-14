@@ -9,7 +9,7 @@
 | WalletID | String | "" |
 | OfferedItem | [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item) | |
 | RequestedItems | list(of [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item)) |  |
-| ChangeWith | New CoinQuantity | |
+| ChangeWith | [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item) | |
 | Deleted | Boolean | False |
 | Visible | Boolean | False |
 | Closed | Boolean | False |
