@@ -7,7 +7,7 @@
 | DateEndAdv | DateTime | DateTime.MinValue |
 | DateChangeCoin | DateTime | DateTime.MinValue |
 | WalletID | String | "" |
-| OfferedItem | [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item) | |
+| OfferedItem | list(of [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item)) | |
 | RequestedItems | list(of [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item)) |  |
 | ChangeWith | [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item) | |
 | Deleted | Boolean | False |
