@@ -15,7 +15,7 @@ Di seguito la raccolta di API utilizzata dal servizio PrivateCoinChange relative
 
 | RESOURCE PATH | HTTP TYPE | QUERY PARAMS AND DEFAULT VALUE | BODY | RETURNS | DESCRIPTION |
 | ------ | ---- |---- | ------ | ------ | ------ |
-| /adverts | GET | active=true |  | List\<Advert\> | Restituisce l'elenco di tutti gli annunci (opportunamente filtrati) |
+| /adverts | GET | filters={active: true, ...} |  | List\<Advert\> | Restituisce l'elenco di tutti gli annunci (opportunamente filtrati) |
 | /adverts | POST |  | NewAdvert | Advert | Crea un nuovo annuncio |
 | /adverts/:id | GET |  |  | Advert | Restituisce un singolo specifico annuncio |
 | /adverts/:id | PUT |  | Advert | Advert | Aggiorna un singolo specifico annuncio |
