@@ -13,12 +13,12 @@ Di seguito la raccolta di API utilizzata dal servizio PrivateCoinChange relative
 | NewAdvert | PUT | FromBody() | Aggiunge un inserzione avente la struttura NewAdvert | 
 | UpdateAdvert | PUT | FromBody() | Modifica una precisa inserzione avente la struttura UpdateAdvert | 
 
-| RESOURCE PATH | HTTP TYPE | QUERY PARAMS AND DEFAULT VALUE | BODY | RETURNS | DESCRIPTION |
-| ------ | ---- |---- | ------ | ------ | ------ |
-| /adverts | GET | filters={active: true, ...} |  | List\<Advert\> | Restituisce l'elenco di tutti gli annunci (opportunamente filtrati) |
-| /adverts | POST |  | NewAdvert | Advert | Crea un nuovo annuncio |
-| /adverts/:id | GET |  |  | Advert | Restituisce un singolo specifico annuncio |
-| /adverts/:id | PUT |  | Advert | Advert | Aggiorna un singolo specifico annuncio |
+| RESOURCE PATH | HTTP TYPE | HTTP HEADERS | QUERY PARAMS AND DEFAULT VALUE | BODY | RETURNS | DESCRIPTION |
+| ------ | ---- |---- | ------ | ------ | ------ | ------ |
+| /adverts | GET | Accept: (application/json - text/plain - text/html - text/xml) | filters={active: true, ...} |  | List\<Advert\> | Restituisce l'elenco di tutti gli annunci (opportunamente filtrati) |
+| /adverts | POST | Accept: (application/json - text/plain - text/html - text/xml) |  | NewAdvert | Advert | Crea un nuovo annuncio |
+| /adverts/:id | GET | Accept: (application/json - text/plain - text/html - text/xml) |  |  | Advert | Restituisce un singolo specifico annuncio |
+| /adverts/:id | PUT | Accept: (application/json - text/plain - text/html - text/xml) |  | Advert | Advert | Aggiorna un singolo specifico annuncio |
 
 
 **NewAdvert**: DTO per creazione di un nuovo annuncio
