@@ -19,6 +19,7 @@ Di seguito la raccolta di API utilizzata dal servizio PrivateCoinChange relative
 | /advertisements | POST | Accept: mime type |  | NewAdvertisement | Advertisement | Crea un nuovo annuncio |
 | /advertisements/:id | GET | Accept: mime type |  |  | Advertisement | Restituisce un singolo specifico annuncio |
 | /advertisements/:id | PUT | Accept: mime type |  | Advertisement | Advertisement | Aggiorna un singolo specifico annuncio |
+| /advertisements/:id | DELETE | Accept: mime type |  |  |  | Elimina un singolo specifico annuncio |
 
 
 **NewAdvertisement**: DTO per creazione di un nuovo annuncio
