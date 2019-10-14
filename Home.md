@@ -17,5 +17,5 @@ Il sito web consentirà solo la gestione degli annunci e lo scambio materiale è
 
 Alla versione attuale, il sistema non prevederà costi di pubblicazione o fee post vendita.
 
-Il [funzionamento del sistema](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Funzionamento-in-breve) in breve.
+Il [funzionamento del sistema](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/Funzionamento-in-breve) in breve.<br />
 [API](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API) del sistema.
