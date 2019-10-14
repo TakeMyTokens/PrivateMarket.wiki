@@ -1,6 +1,6 @@
 | Name | Type | Default value |
 | ---- | ---- | ---- |
-| Identity | Guid | |
+| ID | Guid | |
 | DateUpdate | DateTime | DateTime.MinValue |
 | Current | Boolean | False |
 | DateStartAdv | DateTime | DateTime.MinValue |
