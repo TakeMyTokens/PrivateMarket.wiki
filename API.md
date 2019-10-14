@@ -4,6 +4,7 @@ Di seguito il percorso di root per l'accesso all'engine
 
 Di seguito la raccolta di API utilizzata dal servizio PrivateCoinChange:
 
-| API| Breve descrizione |
-| ------ | ------ |
-| AdverArchive | Restituisce l'elenco completo di tutte le inserzioni presenti (GetAll) | 
+| API| Tipo | Breve descrizione |
+| ------ | ---- | ------ |
+| AdvertArchive | GetAlls | Restituisce l'elenco completo di tutte le inserzioni presenti | 
+| AdvertArchive | GetValue | Restituisce i dati di una singola inserzione con chiave id | 
