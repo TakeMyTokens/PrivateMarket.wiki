@@ -10,9 +10,7 @@
 | OfferedItem | list(of [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item)) | |
 | RequestedItems | list(of [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item)) |  |
 | ChangeWith | [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item) | |
-| Deleted | Boolean | False |
-| Visible | Boolean | False |
-| Closed | Boolean | False |
+| State | Enum | Visible, Deleted, Closed |
 | TransferWithThis | Boolean | False |
 | AcceptOtherItems | Boolean | False |
 | Negotiable | Boolean | False |
