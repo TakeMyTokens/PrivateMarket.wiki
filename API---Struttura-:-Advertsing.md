@@ -1,13 +1,13 @@
 | Name | Type | Default value |
 | ---- | ---- | ---- |
-| ID | Guid | |
+| ID | UUID| |
 | DateUpdate | DateTime | DateTime.MinValue |
 | Current | Boolean | False |
 | DateStartAdv | DateTime | DateTime.MinValue |
 | DateEndAdv | DateTime | DateTime.MinValue |
 | DateChangeCoin | DateTime | DateTime.MinValue |
 | WalletID | String | "" |
-| Have | CoinQuantity | |
+| Have | (Item)[https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item] | |
 | Wish | List(Of CoinQuantity) |  |
 | ChangeWith | New CoinQuantity | |
 | Deleted | Boolean | False |
