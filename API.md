@@ -20,6 +20,7 @@ Di seguito la raccolta di API utilizzata dal servizio PrivateCoinChange relative
 | /adverts/:id | GET |  |  | Advert | Restituisce un singolo specifico annuncio |
 | /adverts/:id | PUT |  | Advert | Advert | Aggiorna un singolo specifico annuncio |
 
+
 **NewAdvert**: DTO per creazione di un nuovo annuncio
 **Advert**: DTO per lettura e/o aggiornamento di annuncio esistente
 
