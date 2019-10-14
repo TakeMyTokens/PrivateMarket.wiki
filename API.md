@@ -22,5 +22,6 @@ Di seguito la raccolta di API utilizzata dal servizio PrivateCoinChange relative
 
 
 **NewAdvert**: DTO per creazione di un nuovo annuncio
+
 **Advert**: DTO per lettura e/o aggiornamento di annuncio esistente
 
