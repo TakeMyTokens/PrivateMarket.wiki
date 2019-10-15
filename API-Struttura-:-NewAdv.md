@@ -1,6 +1,5 @@
 | Name | Type | Default value |
 | ---- | ---- | ---- |
-| ID | UUID| |
 | WalletID | String | "" |
 | Signature | String | "" |
 | DateStartAdv | DateTime | DateTime.MinValue |
