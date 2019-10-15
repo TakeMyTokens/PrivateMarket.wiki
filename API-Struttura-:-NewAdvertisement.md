@@ -4,7 +4,7 @@
 | Signature | String | "" |
 | DateStartAdv | DateTime | DateTime.MinValue |
 | DateEndAdv | DateTime | DateTime.MinValue |
-| OfferedItem | list(of [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item)) | |
+| OfferedItems | list(of [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item)) | |
 | RequestedItems | list(of [Item](https://github.com/TakeMyTokens/PrivateCoinChange/wiki/API---Struttura-:-Item)) |  |
 | Visible | Boolean | true |
 | AcceptOtherItems | Boolean | False |
