@@ -1,4 +1,4 @@
-# Private Coin Ads
+# Private Market
 
 Questo progetto nasce per offrire, a qualsiasi comunità di critovalute, la possibilità di scambiarsi coin o token tra di loro.<br />
 Stiamo parlando di un "annunceria" di beni o servizi gratuito per chiunque.<br />
